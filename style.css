@@ -1,0 +1,298 @@
+/* Base colors – beach palette */
+:root {
+  --beach-blue: #7CC4D5;
+  --beach-light-blue: #A3D6E0;
+  --beach-sand: #F5E0C2;
+  --beach-cream: #FAF5EB;
+  --text-dark: #333;
+  --text-light: #555;
+  --text-white: #fff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--beach-cream);
+}
+
+/* Header */
+
+.header {
+  background-color: var(--beach-blue);
+  color: var(--text-white);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--text-white);
+}
+
+.nav-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-menu a {
+  color: var(--text-white);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-menu a.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Hero header (big image at top) */
+
+.hero-header {
+  margin-bottom: 2rem;
+}
+
+.hero-header img {
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+/* Frontier text section */
+
+.section.frontier {
+  margin-bottom: 2rem;
+  background-color: var(--beach-light-blue);
+  padding: 2rem 1rem;
+  border-radius: 0.5rem;
+}
+
+.frontier h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.2rem;
+  color: var(--text-dark);
+  text-align: center;
+}
+
+.frontier p {
+  margin: 0 auto;
+  max-width: 700px;
+  text-align: center;
+  color: var(--text-dark);
+}
+
+/* Preview strip (only on Home, bigger, rectangular, clean spacing) */
+
+.preview-strip {
+  display: flex;
+  justify-content: center;
+  gap: 4.5rem;           /* even spacing between the 3 items */
+  padding: 2.5rem 0;     /* vertical padding only */
+  background-color: var(--beach-sand);
+  border-radius: 0.8rem;
+  margin-bottom: 2.5rem;
+}
+
+.preview-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;           /* space between image and label */
+  text-align: center;
+}
+
+.preview-item img {
+  width: 240px;          /* bigger, rectangular */
+  height: 180px;         /* 4:3 aspect ratio */
+  border-radius: 0.5rem; /* light corners, not circle */
+  object-fit: cover;
+  border: 1px solid #ccc;
+}
+
+.preview-item span {
+  font-size: 1.15rem;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+/* General section styling */
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Destination cards */
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.card {
+  background: var(--text-white);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.3rem;
+}
+
+.card h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.2rem;
+  color: var(--beach-blue);
+}
+
+.card p {
+  margin: 0 0 0.8rem;
+  font-size: 0.95rem;
+  color: var(--text-light);
+}
+
+.card ul {
+  margin: 0;
+  padding-left: 1.3rem;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+}
+
+.card li {
+  margin-bottom: 0.25rem;
+}
+
+/* Travel Tips list */
+
+.tip-list {
+  margin: 0;
+  padding-left: 1.3rem;
+}
+
+/* Contact form */
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--text-dark);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+/* Button (used on all pages) */
+
+.btn-primary {
+  display: inline-block;
+  padding: 0.7rem 1.8rem;
+  background-color: var(--beach-blue);
+  color: var(--text-white);
+  text-decoration: none;
+  border-radius: 0.3rem;
+  font-weight: 500;
+  margin-top: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #5CAAB5;
+}
+
+/* Footer */
+
+.footer {
+  margin-top: 4rem;
+  background-color: var(--text-dark);
+  color: var(--text-light);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.9rem;
+}
+
+/* Tablet breakpoint (600–900px) */
+
+@media (min-width: 600px) and (max-width: 900px) {
+  .frontier h1 {
+    font-size: 2.4rem;
+  }
+
+  .preview-strip {
+    gap: 3.5rem;
+    padding: 2rem 0;
+  }
+
+  .preview-item img {
+    width: 200px;
+    height: 150px;
+  }
+
+  .card-img {
+    height: 240px;
+  }
+}
+
+/* Desktop breakpoint (>900px) */
+
+@media (min-width: 901px) {
+  .frontier h1 {
+    font-size: 2.8rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .preview-strip {
+    gap: 5rem;
+  }
+}
